@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+	<head>
+		<title>Radium</title>
+		<link href="/images/rad.png" />
+		<meta charset="utf-8">
+</head>
+ <!--надо понимать, что без встроенного css никуда, уж я пробовал... -->
+<style>
+.list {
+        border-left: 1px solid #800;
+        border-right: 1px solid #800;
+        border-bottom: 1px solid #000;
+}
+.list div a {
+	display: block;
+	text-decoration: none;
+	color: #FF0000;
+	padding: 0px 3px 0px 3px;
+}
+.list div a:hover {
+	background: #EEAA88;
+}
+.logo {
+        clear:both;
+        text-align:center;
+        font-size:2em;
+        color: #00ff00;
+        width:100%;
+}
+.logo a, .sublogo a {
+        clear:both;
+        text-align:center;
+        font-size:1.0em;
+        color:#FF0000;
+        width:100%;
+}
+.sublogo {
+        clear:both;
+        text-align:center;
+        font-size:1em;
+        color:#800;
+        width:100%;
+	padding: 2px 0px 12px 0px;
+}
+.category {
+	font-family: sans-serif;
+	font-size: small;
+	margin-bottom: 8px;
+	background: #000;
+}
+.header {
+        background: #000;
+	color: #800000;
+	padding: 0px 3px 0px 3px;
+	font-weight: bold;
+}
+/* это штука, как бальзам на душу, 6 часов подряд расписывать К КАЖДОМУ элементу цвета? Изобрёл велосипед? Молодец. Зачем? 
+Если вручную, то тормозит сам сайт*/
+html, body {
+         background:#000;
+         color:#800000;
+}
+a {
+        color:#000;
+}
+a:hover {
+        color:#DD0000;
+}
+</style>
+<body> 
+	<div class="logo" class="wrapper"><a href="index.htm" target="_top" title="Главная"><foncolor="#FF0000"><big><b>RADUIM</b></big></font></a></br></div>
+	<div class="sublogo" class="wrapper"><a href="frame_menu.htm" target="_blank" title="а сейчас, 6 утра">Справочник статей</a><br /></div>
+	<table class="category" width="100%" border="0" cellspacing="0" cellpadding="0">
+	</table>
+	<table class="category" width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tbody>
+		<tr>
+			<td bgcolor="#fff" class="header"><font color="#800000">Общее</font></td>
+		</tr>
+		<tr>
+			<td class="list">
+			  <div><a href="2.htm" target="board">Явление радиоактивности</a></div>
+			  <div><a href="1.html" target="board">Радий, первый элемент</a></div>
+			  <div><a href="3.html" target="board">Воздействие на органику</a></div>
+			  <div><a href="5.html" target="board">Заблуждения</a></div>
+			  <div><a href="4.html" target="board">Дозиметры</a></div>
+			  <div><a href="6.html" target="board">Модель атома</a></div>
+			</td>
+		</tr>
+	</tbody>
+	</table>
+
+<!--ВИДЫ ИЗЛУЧЕНИИ-->
+<table class="category" width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tbody>
+		<tr>
+			<td bgcolor="#fff" class="header"><font color="#800000">Виды излучении</font></td>
+		</tr>
+		<tr>
+			<td class="list">
+			  <div><a href="8.html" target="board">Открытие видов излучении</a></div>
+			  <div><a href="alfa.html" target="board">Альфа-излучение</a></div>
+			  <div><a href="beta.html" target="board">Бета-излучение</a></div>
+			  <div><a href="gamma.html" target="board">Гамма-излучение</a></div>
+		</tr>
+	</tbody>
+	</table>
+
+<!--Защита от радиации, и только-->
+<table class="category" width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tbody>
+		<tr>
+			<td bgcolor="#fff" class="header"><font color="#800000">Защита от радиации</font></td>
+		</tr>
+		<tr>
+			<td class="list">
+			  <div><a href="7.html" target="board">Радиационная безопасность</a></div>
+			  <div><a href="9.html" target="board">Допустимая и неприемлемая доза</a></div>
+			  <div><a href="" target="board"> </a></div>
+			  <div><a href="" target="board"> </a></div>
+			  <div><a href="" target="board"> </a></div>
+			  <div><a href="" target="board"> </a></div>
+			</td>
+		</tr>
+	</tbody>
+	</table>
+
+	<!--Видео, книги и т.п -->
+       <table class="category" width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tbody>
+		<tr>
+			<td class="header">Источники</td>
+		</tr>
+		<tr>
+			<td class="list">
+			  <div><a href="https://cutt.ly/AxN4lIb" target="board" align="left">Википедия</a></div>
+			  <div><a href="sized/ultra_zivert.jpeg" align="left" target="board">Таблица радиационного изл.</a></div>
+			  <div><a href="dop.html" target="board" align="left">Доп. материалы </a></div>
+			  <div><a href="" target="_top" align="left"></a></div>
+			  <div><a href="" target="_top" align="left"></a></div>
+			</td>
+		</tr>
+	</tbody>
+	</table>
+	
+</body>
+</html>
